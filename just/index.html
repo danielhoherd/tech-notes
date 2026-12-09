@@ -4814,6 +4814,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#comparison-between-just-and-make-for-running-tasks" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Comparison between <code>just</code> and <code>make</code> for running tasks
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#links" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -10032,6 +10043,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#comparison-between-just-and-make-for-running-tasks" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Comparison between <code>just</code> and <code>make</code> for running tasks
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#links" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -10076,6 +10098,38 @@
 <li><code>just -l</code> lists all available recipes, something that is not standard in <code>make</code>.</li>
 <li><code>just</code> can be run from any subdirectory within a project, and it will look up through the subdirs for a <code>justfile</code> and run the command from the directory the justfile is located within. This can be overridden using the <code>[no-cd]</code> attribute on the target. <a href="https://just.systems/man/en/working-directory.html">https://just.systems/man/en/working-directory.html</a></li>
 </ul>
+<h2 id="comparison-between-just-and-make-for-running-tasks">Comparison between <code>just</code> and <code>make</code> for running tasks<a class="headerlink" href="#comparison-between-just-and-make-for-running-tasks" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>make</th>
+<th>just</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Easy syntax</td>
+<td>no</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>Ubiquitous</td>
+<td>yes</td>
+<td>no</td>
+</tr>
+<tr>
+<td>Can run targets found in parent directories (this is both good and bad)</td>
+<td>no</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>Built in tab completion</td>
+<td>yes</td>
+<td>no</td>
+</tr>
+</tbody>
+</table>
 <h2 id="links">Links<a class="headerlink" href="#links" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Manual: <a href="https://just.systems/man/en">https://just.systems/man/en</a></li>
