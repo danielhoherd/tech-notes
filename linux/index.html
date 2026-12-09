@@ -10576,14 +10576,15 @@
 <p><code>cgroup</code> is one of the linux namespaces. (see <code>man namespaces</code> for more info.)</p>
 <h3 id="tools-and-stuff">Tools and stuff<a class="headerlink" href="#tools-and-stuff" title="Permanent link">&para;</a></h3>
 <ul>
-<li><code>lsns</code> - list namespaces</li>
+<li><code>/proc/self/cgroup</code> - cgroup introspection</li>
+<li><code>cgclassify</code> - move running task(s) to given cgroup</li>
 <li><code>cgcreate</code> - create new cgroup</li>
 <li><code>cgexec</code> - run the task in given control group</li>
-<li><code>cgclassify</code> - move running task(s) to given cgroup</li>
+<li><code>lsns</code> - list namespaces</li>
 <li><code>nsenter</code> - Run a command in a referenced process cgroup config</li>
+<li><code>rfkill</code> - "for enabling and disabling wireless devices"</li>
 <li><code>systemd-cgls</code> - systemd-cgls - Recursively show control group contents</li>
 <li><code>systemd-cgtop</code> - Show top control groups by their resource usage</li>
-<li><code>/proc/self/cgroup</code> - cgroup introspection</li>
 </ul>
 <h3 id="various-namespace-aware-tool-examples">Various namespace-aware tool examples<a class="headerlink" href="#various-namespace-aware-tool-examples" title="Permanent link">&para;</a></h3>
 <h4 id="ps-cgroup-output">ps cgroup output<a class="headerlink" href="#ps-cgroup-output" title="Permanent link">&para;</a></h4>
