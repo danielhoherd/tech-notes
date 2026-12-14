@@ -2768,6 +2768,32 @@
   
   
     <li class="md-nav__item">
+      <a href="../fail2ban/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  fail2ban
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../falco/" class="md-nav__link">
         
   
@@ -10970,7 +10996,7 @@
 </span></code></pre></div>
 <h2 id="limit-root-login-to-key-based-auth">Limit root login to key based auth<a class="headerlink" href="#limit-root-login-to-key-based-auth" title="Permanent link">&para;</a></h2>
 <p>In /etc/ssh/sshd_config</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>PermitRootLogin without-password
+<div class="language-text highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>PermitRootLogin prohibit-password
 </span></code></pre></div>
 <h2 id="allow-ssh-users-to-access-desktop-documents-and-other-folders-on-macos-26">Allow ssh users to access Desktop, Documents, and other folders on macOS 26+<a class="headerlink" href="#allow-ssh-users-to-access-desktop-documents-and-other-folders-on-macos-26" title="Permanent link">&para;</a></h2>
 <p>Give <code>/usr/libexec/sshd-keygen-wrapper</code> full disk access in settings -&gt; Security settings -&gt; Full Disk Access. You should not need to give any other commands Full Disk Access.</p>
